@@ -59,6 +59,3 @@ Mouaici Massine,
 Amrane Abdelkader
 
 
-9. Accès au code source
-
-Le projet est disponible sur GitHub :  ...............................
